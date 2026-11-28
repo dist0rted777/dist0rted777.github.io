@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dist0rted</title>
+  <meta name="description" content="Mechatronics engineer and developer. Robotics, AI software, and web apps.">
+  <meta name="author" content="dist0rted">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://dist0rted777.github.io/dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="dist0rted">
+  <meta property="og:title" content="dist0rted">
+  <meta property="og:description" content="Mechatronics engineer and developer. Robotics, AI software, and web apps.">
+  <meta property="og:url" content="https://dist0rted777.github.io/dev/">
+  <meta property="og:image" content="https://dist0rted777.github.io/dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="dist0rted">
+  <meta name="twitter:description" content="Mechatronics engineer and developer. Robotics, AI software, and web apps.">
+  <meta name="twitter:image" content="https://dist0rted777.github.io/dev/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0c0c;
+      --fg: #f3efe6;
+      --muted: #9a9488;
+      --line: #2a2722;
+      --card: #161513;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); color: var(--fg); }
+    body {
+      font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0 96px;
+    }
+    header { max-width: 680px; margin-bottom: 64px; }
+    .wordmark {
+      font-family: Syne, "Instrument Sans", sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.6rem, 7vw, 4.4rem);
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+    }
+    .lede {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px 24px;
+    }
+    article {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+    article.feature { grid-column: 1 / -1; }
+    .shot {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .feature .shots {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 12px;
+    }
+    .feature .shots .shot:last-child img { height: 100%; object-fit: cover; }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 650;
+      letter-spacing: -0.03em;
+    }
+    .body {
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.55;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      list-style: none;
+    }
+    .chips li {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      color: var(--fg);
+      letter-spacing: 0.01em;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.92rem;
+      font-weight: 550;
+    }
+    .links a { text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; }
+    .links a:hover { border-bottom-color: var(--fg); }
+    .skills {
+      margin-top: 72px;
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
+    }
+    .skills h2 { margin-bottom: 8px; }
+    .skills .body { margin-bottom: 22px; max-width: 40rem; }
+    .skill-blocks {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px 16px;
+    }
+    .skill-blocks h3 {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 72px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 800px) {
+      .grid, .feature .shots, .skill-blocks { grid-template-columns: 1fr; }
+      article.feature { grid-column: auto; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1180px, calc(100% - 28px)); padding: 40px 0 72px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="wordmark">dist0rted</p>
+      <p class="lede">Mechatronics engineer and developer. B.Eng Mechatronics. I build robots, AI software and web apps, and I consult on Microsoft Dynamics 365 and Power Platform.</p>
+    </header>
+
+    <main class="grid">
+      <article class="feature">
+        <div class="shot"><img src="media/sentinel.jpg" alt="Dist0rted_Sentinel indoor patrol robot" width="960" height="720"></div>
+        <h2>Dist0rted_Sentinel</h2>
+        <p class="body">Indoor patrol robot with an Android command app. It learns a route by teach-and-repeat, holds heading with IMU and wheel-encoder feedback, and avoids obstacles with ultrasonic sensing. The current hardware is an ESP32-S3 that runs its own Wi-Fi access point and talks to the app over UDP. An earlier build also streams a live camera feed from an ESP32-CAM.</p>
+        <ul class="chips">
+          <li>ESP32-S3</li><li>C++</li><li>Android</li><li>Kotlin</li><li>Java</li>
+          <li>IMU</li><li>Encoders</li><li>Ultrasonic</li><li>UDP</li><li>PlatformIO</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/dist0rted777/sentinel-tank-v3" target="_blank" rel="noopener noreferrer">Source, current build</a>
+          <a href="https://github.com/dist0rted777/Mobile-Robot-Control-Framework" target="_blank" rel="noopener noreferrer">Source, camera build</a>
+        </p>
+      </article>
+
+      <article>
+        <div class="shot"><img src="media/agent-creator.jpg" alt="Agent Creator Lab" width="1200" height="630"></div>
+        <h2>Agent Creator</h2>
+        <p class="body">A web app that guides you through an AI agent's mission, personality, responsibilities and visual style, then exports a portable blueprint and portrait. Built with OpenRouter and Vercel serverless functions. You bring your own API key; it is not stored on the server.</p>
+        <ul class="chips">
+          <li>JavaScript</li><li>OpenRouter</li><li>Vercel</li>
+        </ul>
+        <p class="links">
+          <a href="https://agentscreator.lucidlabsltd.com/" target="_blank" rel="noopener noreferrer">Live demo</a>
+          <a href="https://github.com/LUCID-LABS-LTD/lucid-agent-creator" target="_blank" rel="noopener noreferrer">Source</a>
+        </p>
+      </article>
+
+      <article>
+        <h2>Sermon Clipper</h2>
+        <p class="body">Turns a long preaching video into short vertical clips. ElevenLabs Scribe transcribes with word-level timestamps, a DeepSeek model on OpenRouter proposes the strong moments, and FFmpeg cuts 9:16 clips with karaoke-style captions. The stack is a Dockerised API, worker and web app.</p>
+        <ul class="chips">
+          <li>Python</li><li>Docker</li><li>FFmpeg</li><li>ElevenLabs</li><li>OpenRouter</li><li>DeepSeek</li><li>Redis</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>Lucid Labs Creative Suite</h2>
+        <p class="body">A set of AI tools for UGC and filmmaking. ugc-creator is a working CLI prototype that turns a product card, photos and a short brief into ad concepts, scripts, shot plans and images through OpenRouter and Runware, and checks each model response against strict rules before use. film-creator is an early-stage command-line pipeline for turning a story, voice recording or talking video into a narrated picture film.</p>
+        <ul class="chips">
+          <li>Python</li><li>OpenRouter</li><li>Runware</li>
+        </ul>
+        <p class="links">
+          <a href="https://lucidlabsltd.com/" target="_blank" rel="noopener noreferrer">Lucid Labs</a>
+        </p>
+      </article>
+
+      <article>
+        <div class="shot"><img src="media/drone-world.jpg" alt="Webots simulation of a drone on an inspection pad" width="768" height="432"></div>
+        <h2>Drone Inspection Robot</h2>
+        <p class="body">A Webots simulation in which a Mavic 2 Pro flies a rectangular path around a building, captures 16 images, and sends them to Groq's Llama 4 Scout vision model for crack and deterioration assessment. Results stream to a Flask dashboard over Server-Sent Events.</p>
+        <ul class="chips">
+          <li>Webots</li><li>Python</li><li>Groq</li><li>Flask</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/dist0rted777/Drone-Inspection-Robot" target="_blank" rel="noopener noreferrer">Source</a>
+        </p>
+      </article>
+
+      <article>
+        <h2>Editing Agent</h2>
+        <p class="body">A registry-driven AI motion-graphics pipeline. Zod schemas define edit blueprints, a component registry holds Remotion graphics, and an API directs edits against brand tokens and style packs. A local studio previews and renders MP4s, with FFmpeg building the proxies.</p>
+        <ul class="chips">
+          <li>TypeScript</li><li>Remotion</li><li>Zod</li><li>FFmpeg</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/dist0rted777/editing-agent" target="_blank" rel="noopener noreferrer">Source</a>
+        </p>
+      </article>
+
+      <article>
+        <h2>Oga Groove</h2>
+        <p class="body">An AI character that chats in Nigerian Pidgin, plus a live browser voice-call app on a Python server. It combines DeepSeek with ElevenLabs speech-to-text and text-to-speech and an Anam live avatar.</p>
+        <ul class="chips">
+          <li>Python</li><li>DeepSeek</li><li>ElevenLabs</li><li>Anam</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>CRYPT</h2>
+        <p class="body">Storefront and owner admin for CRYPT, a luxury streetwear brand, including catalogue, cart, delivery by state, and owner tools.</p>
+        <ul class="chips">
+          <li>Next.js</li><li>TypeScript</li><li>React</li><li>Supabase</li><li>Drizzle</li>
+        </ul>
+        <p class="links">
+          <a href="https://crypt-vert.vercel.app/" target="_blank" rel="noopener noreferrer">Live site</a>
+        </p>
+      </article>
+
+      <article>
+        <h2>Monakofi Lashes</h2>
+        <p class="body">A Next.js site for a lash studio, with reviews, appointment guidance and booking.</p>
+        <ul class="chips">
+          <li>Next.js</li><li>React</li><li>Supabase</li>
+        </ul>
+        <p class="links">
+          <a href="https://monakofi-lashes.vercel.app/" target="_blank" rel="noopener noreferrer">Live site</a>
+        </p>
+      </article>
+    </main>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <p class="body">B.Eng Mechatronics. Microsoft certified as a Power Platform Solution Architect Expert, Power Platform Functional Consultant Associate, and Azure Network Engineer Associate.</p>
+      <div class="skill-blocks">
+        <div>
+          <h3>Engineering</h3>
+          <ul class="chips">
+            <li>Mechatronics</li><li>Robotics</li><li>ESP32</li><li>Embedded C++</li>
+            <li>Sensors and feedback</li><li>Motion control</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Software</h3>
+          <ul class="chips">
+            <li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C++</li>
+            <li>Android</li><li>React</li><li>Git</li>
+          </ul>
+        </div>
+        <div>
+          <h3>AI and cloud</h3>
+          <ul class="chips">
+            <li>LLM applications</li><li>OpenRouter</li><li>DeepSeek</li>
+            <li>Vercel</li><li>FastAPI</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Microsoft</h3>
+          <ul class="chips">
+            <li>Dynamics 365</li><li>Power Platform</li><li>Power Apps</li><li>Power Automate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>dist0rted</footer>
+  </div>
+</body>
+</html>
