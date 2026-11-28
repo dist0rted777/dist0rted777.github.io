@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dist0rted</title>
+  <meta name="description" content="Video editor. Samples from 7 years of client work. More available on request.">
+  <meta name="author" content="dist0rted">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://dist0rted777.github.io/work/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="dist0rted">
+  <meta property="og:title" content="dist0rted">
+  <meta property="og:description" content="Video editor. Samples from 7 years of client work. More available on request.">
+  <meta property="og:url" content="https://dist0rted777.github.io/work/">
+  <meta property="og:image" content="https://dist0rted777.github.io/work/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="dist0rted">
+  <meta name="twitter:description" content="Video editor. Samples from 7 years of client work. More available on request.">
+  <meta name="twitter:image" content="https://dist0rted777.github.io/work/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0c0c;
+      --fg: #f3efe6;
+      --muted: #9a9488;
+      --line: #2a2722;
+      --card: #161513;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); color: var(--fg); }
+    body {
+      font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0 96px;
+    }
+    header { max-width: 640px; margin-bottom: 56px; }
+    .wordmark {
+      font-family: Syne, "Instrument Sans", sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.6rem, 7vw, 4.4rem);
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+    }
+    .lede {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.55;
+      font-weight: 400;
+      max-width: 36rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px 20px;
+    }
+    figure { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    figure.wide { grid-column: span 2; }
+    .frame {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .frame.portrait { aspect-ratio: 9 / 16; }
+    .frame.landscape { aspect-ratio: 16 / 9; }
+    video, .frame img, .frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: #000;
+    }
+    video { object-fit: contain; }
+    figcaption h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    figcaption p {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+    .yt-play {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+    .yt-play img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .play {
+      position: relative;
+      z-index: 1;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(12, 12, 12, 0.72);
+      border: 1px solid rgba(243, 239, 230, 0.35);
+      display: grid;
+      place-items: center;
+      backdrop-filter: blur(6px);
+    }
+    .play::after {
+      content: "";
+      display: block;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 8px 0 8px 14px;
+      border-color: transparent transparent transparent var(--fg);
+      margin-left: 3px;
+    }
+    .yt-play:hover .play { background: rgba(12, 12, 12, 0.9); }
+    footer {
+      margin-top: 72px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      figure.wide { grid-column: span 2; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1180px, calc(100% - 28px)); padding: 40px 0 72px; }
+      .grid { grid-template-columns: 1fr; gap: 32px; }
+      figure.wide { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="wordmark">dist0rted</p>
+      <p class="lede">Video editor. Samples from 7 years of client work. More available on request.</p>
+    </header>
+    <main>
+      <div class="grid">
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/abl-intro.jpg" preload="metadata" controls playsinline>
+              <source src="media/abl-intro.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>ABL Intro</h2>
+            <p>Opening edit for a basketball event.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/basketball-ticket-promo.jpg" preload="metadata" controls playsinline>
+              <source src="media/basketball-ticket-promo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Basketball Ticket Promo</h2>
+            <p>Short promo for a league event.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/voll-ng-ugc-ad.jpg" preload="metadata" controls playsinline>
+              <source src="media/voll-ng-ugc-ad.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>voll.ng UGC Ad</h2>
+            <p>AI UGC spot for a family drink.</p>
+          </figcaption>
+        </figure>
+        <figure class="wide">
+          <div class="frame landscape">
+            <video poster="media/university-drink-advert.jpg" preload="metadata" controls playsinline>
+              <source src="media/university-drink-advert.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Juice drink advert</h2>
+            <p>Promo for a juice drink launch.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/eyemax-ad.jpg" preload="metadata" controls playsinline>
+              <source src="media/eyemax-ad.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>EyeMax Product Ad</h2>
+            <p>Health product short.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/vitamin-c-ad.jpg" preload="metadata" controls playsinline>
+              <source src="media/vitamin-c-ad.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Vitamin C Product Ad</h2>
+            <p>Health product short.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/neighbourhood-pharmacy-ad.jpg" preload="metadata" controls playsinline>
+              <source src="media/neighbourhood-pharmacy-ad.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Neighbourhood Pharmacy Ad</h2>
+            <p>Spot on original, authentic medicine.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/marriage-teaching-reel-1.jpg" preload="metadata" controls playsinline>
+              <source src="media/marriage-teaching-reel-1.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Marriage Teaching Reel 1</h2>
+            <p>Short-form teaching reel for a ministry client.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="frame portrait">
+            <video poster="media/marriage-teaching-reel-2.jpg" preload="metadata" controls playsinline>
+              <source src="media/marriage-teaching-reel-2.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>
+            <h2>Marriage Teaching Reel 2</h2>
+            <p>Short-form teaching reel for a ministry client.</p>
+          </figcaption>
+        </figure>
+        <figure class="wide">
+          <div class="frame landscape" data-yt="rfLJxi0ccGg">
+            <button class="yt-play" type="button" aria-label="Play University Lifestyle Interview">
+              <img src="media/university-lifestyle-interview.jpg" alt="">
+              <span class="play" aria-hidden="true"></span>
+            </button>
+          </div>
+          <figcaption>
+            <h2>University Lifestyle Interview</h2>
+            <p>Long-form edit of a student life interview.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </main>
+    <footer>dist0rted</footer>
+  </div>
+  <script>
+    document.querySelectorAll("[data-yt]").forEach(function (box) {
+      var btn = box.querySelector(".yt-play");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var id = box.getAttribute("data-yt");
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+        frame.title = "University Lifestyle Interview";
+        frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        frame.allowFullscreen = true;
+        frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        box.innerHTML = "";
+        box.appendChild(frame);
+      });
+    });
+  </script>
+</body>
+</html>
